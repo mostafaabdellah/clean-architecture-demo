@@ -1,0 +1,43 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+_ReSharper*/
+*.DotSettings.user
+TestResults/
+*.Coverage/
+.coverage/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+## Entity Framework migrations output (keep Migrations/ folders)
+*.mdf
+*.ldf
+
+## Secrets
+appsettings.*.Local.json
+secrets.json
+.env
+*.pfx
+*.p12
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Rider / JetBrains
+.idea/
+
+## VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+## Docker
+docker-compose.override.yml

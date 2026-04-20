@@ -1,0 +1,6 @@
+@FieldServiceScheduling.API_HostAddress = http://localhost:5049
+
+GET {{FieldServiceScheduling.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
